@@ -1,2 +1,2 @@
 # Battleships
-As my computer science NEA required me to learn Object Oriented Programming, I decided to build a mini battleships program that can be played as single and multiplayer.
+I built a single or two player verison of battleships to learn OOP
